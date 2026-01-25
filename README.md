@@ -20,6 +20,8 @@ The dataset contains survey responses including professional experience, job rol
 
 ## Files
 - `AI_Adoption_Analysis.ipynb`: Main analysis notebook
+- .csv and .pdf files used for analysis are left out due to size.
+- .csv and .pdf files can be found at https://survey.stackoverflow.com using 2024 data
 
 ## Conclusion
 The results suggest that technical environment and professional role strongly influence AI adoption, while non-adoption is harder to predict using technical features alone.
