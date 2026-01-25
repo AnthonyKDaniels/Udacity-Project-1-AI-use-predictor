@@ -1,0 +1,24 @@
+# =========================
+# Ignore raw data files
+# =========================
+data/raw/
+data/raw/*.csv
+data/raw/*.pdf
+
+# Ignore all CSV and PDF files anywhere
+*.csv
+*.pdf
+
+# =========================
+# Jupyter & Python noise
+# =========================
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# =========================
+# OS junk
+# =========================
+.DS_Store
+
+
